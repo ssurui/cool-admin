@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql:*)",
+      "Bash(node:*)",
+      "Bash(brew services:*)",
+      "Bash(brew list)",
+      "Bash(docker:*)",
+      "Bash(DOCKER_HOST=unix:///var/run/docker.sock docker compose:*)",
+      "Bash(open:*)",
+      "Bash(do:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)",
+      "Bash(brew install:*)",
+      "Bash(rm:*)"
+    ]
+  }
+}
